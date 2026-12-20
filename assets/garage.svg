@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 570" fill="#f6f3e9" stroke="#19191b" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+  <title>A classic muscle car with its hood up</title>
+  <defs>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.6" stroke="none" fill="#ff3987"/></pattern>
+    <pattern id="hatch" width="6" height="8" patternTransform="rotate(34)" patternUnits="userSpaceOnUse"><path d="M0 0V8" stroke-width="3"/></pattern>
+    <pattern id="grille" width="14" height="9" patternUnits="userSpaceOnUse"><path d="M0 0H14V9" fill="none" stroke="#f6f3e9" stroke-width="1.5"/></pattern>
+    <g id="spoke"><path d="M-9-14-14-49Q0-55 14-49L9-14"/><path d="M-6-21-8-46 0-47Z" stroke="none" fill="#19191b"/><circle cy="-12" r="3" stroke-width="2"/></g>
+    <g id="wheel">
+      <circle r="95" fill="#19191b" stroke="#f6f3e9" stroke-width="2"/>
+      <circle r="90" fill="none" stroke="#f6f3e9" stroke-width="3" stroke-dasharray="1 8"/>
+      <circle r="81" fill="none" stroke="#f6f3e9" stroke-width="1.5"/>
+      <path d="M-74-9A75 75 0 0 1 69-29M-62 41A75 75 0 0 0 70 28" fill="none" stroke="#f6f3e9" stroke-width="7" stroke-dasharray="6 5 3 6 10 9"/>
+      <circle r="65"/><circle r="59" fill="#19191b" stroke-width="2"/>
+      <path d="M-55 1A55 55 0 0 0 55 1A57 65 0 0 1-55 1Z" fill="#ff3987" stroke="none"/>
+      <g transform="translate(6 0) scale(.91)"><use xlink:href="#spoke"/><use xlink:href="#spoke" transform="rotate(72)"/><use xlink:href="#spoke" transform="rotate(144)"/><use xlink:href="#spoke" transform="rotate(216)"/><use xlink:href="#spoke" transform="rotate(288)"/><circle r="9" fill="#ff3987"/></g>
+    </g>
+    <g id="lamp"><circle r="31"/><circle r="25" fill="#19191b" stroke-width="2"/><circle r="21" fill="url(#hatch)" stroke="#f6f3e9" stroke-width="2"/><path d="M-17 6Q-19-18 6-18L-7-1 14-10Q8 3-17 6Z" stroke="none"/><path d="M-7 14Q5 20 15 7" fill="none" stroke="#f6f3e9" stroke-width="2"/></g>
+    <g id="flare" stroke="none"><path d="M0-27 4-5 21 0 4 4 0 27-4 5-21 0-4-4Z"/></g>
+  </defs>
+  <circle cx="526" cy="271" r="243" fill="url(#dots)" stroke="none"/>
+  <path d="M40 240H208M80 224H241M757 115H906M798 129H873M39 483H278M194 498H488M713 448H849M757 434H913" fill="none" stroke="#ff3987" stroke-width="4"/>
+  <use xlink:href="#flare" transform="translate(104 169)"/><use xlink:href="#flare" transform="translate(864 178) scale(.65)"/><use xlink:href="#flare" transform="translate(718 68) scale(.54)"/>
+  <path d="M33 461 878 361 931 375 897 392 924 394 651 502 742 497 612 521 416 533 443 520 248 518 336 500 93 483 162 476Z" stroke="none" fill="#0b0b0d"/>
+  <path d="M78 357Q65 483 140 484L198 481Q231 474 238 428L533 473 575 517 620 517 678 424 818 369Q820 415 864 407L891 388 908 293 613 252Z" fill="#19191b" stroke="#f6f3e9"/>
+  <use xlink:href="#wheel" transform="translate(858 338) skewY(-12) scale(.47 .74)"/>
+  <use xlink:href="#wheel" transform="translate(616 417) skewY(-11) scale(.752 1.07)"/>
+  <!-- Roof, glazing and quarter window -->
+  <path d="M379 274Q511 156 556 146 640 127 749 147L849 223 673 284Z" stroke-width="10" stroke="#f6f3e9"/>
+  <path d="M387 269Q512 160 560 149 658 130 750 151L848 226 648 287Z"/>
+  <path d="M423 259Q530 168 561 162 620 151 710 160L641 270Z" fill="#19191b"/>
+  <path d="M532 247 615 162 673 163 581 256ZM598 256 684 164 693 165 620 258Z" stroke="none" fill="url(#grille)"/>
+  <path d="M471 251 546 186 612 163 582 187 528 219 575 209 528 242Z" stroke="none"/>
+  <path d="M657 270 728 161Q744 155 758 170L824 222Z" fill="#19191b"/>
+  <path d="M757 167 755 242M726 174 676 253 730 235M763 180 799 218" fill="none" stroke="#f6f3e9" stroke-width="3"/>
+  <path d="M725 182 692 237 708 234Z M765 192 787 218 765 224Z" stroke="none"/>
+  <!-- Stamped underside of the open hood -->
+  <path d="M343 256 147 52Q142 40 163 42L486 86Q504 90 518 107L653 271Z" fill="#19191b" stroke="#f6f3e9" stroke-width="8"/>
+  <path d="M351 241 175 60 489 101 620 256Z" fill="none" stroke="#f6f3e9" stroke-width="3"/>
+  <path d="M217 82 313 182 321 98ZM348 102 364 193 452 171ZM399 109 529 193 475 119ZM384 210 489 189 566 235Z" stroke="#f6f3e9" stroke-width="7" fill="none"/>
+  <path d="M185 73 322 224 290 206ZM503 105 650 265 631 257Z" fill="#ff3987" stroke="none"/>
+  <path d="M159 50 392 81M199 55 260 63" stroke="#ff3987" stroke-width="3"/>
+  <path d="M542 213 597 285 574 281 551 248 547 269 534 264Z"/>
+  <circle cx="547" cy="227" r="5"/>
+  <!-- Air cleaner, distributor, belts and intake runners -->
+  <path d="M54 310 285 251 608 260 637 288 475 365Z"/>
+  <path d="M111 308 309 260 610 270 454 347Z" fill="#19191b"/>
+  <path d="M194 303 193 279 232 260 286 260 288 298Z M381 301 435 257 491 264 522 298Z" fill="url(#hatch)" stroke="#f6f3e9"/>
+  <path d="M257 304V270L292 244 397 248 436 283V318Z"/>
+  <path d="M220 303Q236 251 308 285L336 319M375 315Q365 254 463 283L493 310M398 321Q409 282 450 300L461 316" fill="none" stroke="#ff3987" stroke-width="7"/>
+  <path d="M264 216 267 249Q269 269 352 271T443 252L449 220Z"/>
+  <path d="M274 231V250Q342 276 439 252V231Z" fill="url(#hatch)"/>
+  <ellipse cx="356" cy="217" rx="93" ry="21"/><ellipse cx="356" cy="215" rx="72" ry="13" fill="#19191b"/>
+  <path d="M293 215Q323 201 407 214L360 214 320 221Z" stroke="none"/><path d="M356 213V202M349 206H363" stroke="#ff3987"/>
+  <circle cx="311" cy="309" r="29"/><circle cx="311" cy="309" r="17" fill="#19191b"/><circle cx="311" cy="309" r="5"/>
+  <path d="M120 315 155 295 469 319 448 352Z"/><path d="M144 313 168 305 437 327 422 335Z" fill="#19191b"/>
+  <!-- Fender, rocker, long side stripe and bumper return -->
+  <path d="M464 332Q522 289 617 267L774 233 820 215 917 211 903 237 914 255 904 334 902 336Q909 251 858 258 808 265 805 370L695 422Q706 302 633 300 544 300 526 458L474 477Z" stroke="#f6f3e9" stroke-width="8"/>
+  <path d="M462 334Q524 292 618 268L784 231 823 214 917 211 902 237 913 255 904 323Q903 246 858 254 803 260 801 369L698 417Q704 295 631 296 544 299 522 458L474 475Z"/>
+  <path d="M497 338 902 233 912 255 902 287Q875 222 824 276L798 302 693 341Q670 282 618 296 570 302 534 374L490 390Z" fill="#19191b"/>
+  <path d="M489 339 903 233 907 241 491 349Z" fill="#ff3987" stroke="none"/>
+  <path d="M493 354 899 247" fill="none" stroke="#ff3987" stroke-width="2"/>
+  <path d="M697 352 801 312 793 364 702 406Z M488 402 532 380 518 439 487 456Z" fill="url(#hatch)" stroke="none"/>
+  <path d="M686 260 698 311 705 383 772 354 789 267 788 233M837 222 900 219M707 399 795 360M533 314Q575 289 643 280" fill="none" stroke-width="2"/>
+  <path d="M735 274 759 268" stroke="#f6f3e9" stroke-width="4"/>
+  <path d="M660 273 665 251Q640 246 650 230L675 228Q688 245 674 249L679 268Z"/><path d="M652 238 670 235" stroke-width="3"/>
+  <path d="M524 389 507 396 507 406 522 398Z M897 268 908 266 907 276 900 279Z" fill="#ff3987" stroke-width="2"/>
+  <!-- Twin round lamps, grille, chrome and lower valance -->
+  <path d="M48 304 493 339 490 414 502 433 484 480 73 441 54 400Z" stroke-width="9" stroke="#f6f3e9"/>
+  <path d="M47 304 495 339 489 420 56 387Z"/><g transform="matrix(1 .08 0 1 58 312)">
+    <path d="M0 0H426L421 73H6Z" fill="#19191b"/>
+    <path d="M133 9H290V64H133Z" fill="url(#grille)" stroke="#f6f3e9" stroke-width="2"/>
+    <path d="M198 30H225L213 44Z" fill="#ff3987" stroke="none"/>
+    <use xlink:href="#lamp" x="36" y="36"/><use xlink:href="#lamp" x="98" y="36"/><use xlink:href="#lamp" x="325" y="36"/><use xlink:href="#lamp" x="388" y="36"/>
+  </g>
+  <path d="M55 395 498 426 483 479 76 439Z"/>
+  <path d="M69 408 477 446 473 463 87 430Z" fill="#19191b"/>
+  <path d="M97 420 144 424M391 447 449 452" stroke="#ff3987" stroke-width="7"/>
+  <path d="M41 381 490 417 523 405 520 430 489 444 44 404Z"/>
+  <path d="M48 392 486 429 516 416 490 439 97 402Z" fill="#19191b" stroke="none"/>
+  <path d="M214 406 326 415 322 456 212 446Z" fill="#19191b"/><path d="M219 412 319 420 317 450 218 442Z" fill="none" stroke="#f6f3e9" stroke-width="2"/>
+  <path d="M248 438 260 417H266L254 438ZM259 439 271 418H280L268 440ZM273 440 285 419H298L286 441Z" fill="#ff3987" stroke="none"/>
+  <use xlink:href="#flare" transform="translate(484 418) scale(1.4)"/><use xlink:href="#flare" transform="translate(87 315) scale(.65)"/>
+</svg>
