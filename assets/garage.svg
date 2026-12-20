@@ -1,83 +1,169 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 570" fill="#f6f3e9" stroke="#19191b" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
-  <title>A classic muscle car with its hood up</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="86 360 816 278" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>Custom Mustang fastback, front three-quarter view</title>
   <defs>
-    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.6" stroke="none" fill="#ff3987"/></pattern>
-    <pattern id="hatch" width="6" height="8" patternTransform="rotate(34)" patternUnits="userSpaceOnUse"><path d="M0 0V8" stroke-width="3"/></pattern>
-    <pattern id="grille" width="14" height="9" patternUnits="userSpaceOnUse"><path d="M0 0H14V9" fill="none" stroke="#f6f3e9" stroke-width="1.5"/></pattern>
-    <g id="spoke"><path d="M-9-14-14-49Q0-55 14-49L9-14"/><path d="M-6-21-8-46 0-47Z" stroke="none" fill="#19191b"/><circle cy="-12" r="3" stroke-width="2"/></g>
-    <g id="wheel">
-      <circle r="95" fill="#19191b" stroke="#f6f3e9" stroke-width="2"/>
-      <circle r="90" fill="none" stroke="#f6f3e9" stroke-width="3" stroke-dasharray="1 8"/>
-      <circle r="81" fill="none" stroke="#f6f3e9" stroke-width="1.5"/>
-      <path d="M-74-9A75 75 0 0 1 69-29M-62 41A75 75 0 0 0 70 28" fill="none" stroke="#f6f3e9" stroke-width="7" stroke-dasharray="6 5 3 6 10 9"/>
-      <circle r="65"/><circle r="59" fill="#19191b" stroke-width="2"/>
-      <path d="M-55 1A55 55 0 0 0 55 1A57 65 0 0 1-55 1Z" fill="#ff3987" stroke="none"/>
-      <g transform="translate(6 0) scale(.91)"><use xlink:href="#spoke"/><use xlink:href="#spoke" transform="rotate(72)"/><use xlink:href="#spoke" transform="rotate(144)"/><use xlink:href="#spoke" transform="rotate(216)"/><use xlink:href="#spoke" transform="rotate(288)"/><circle r="9" fill="#ff3987"/></g>
+    <style>
+      .ink{fill:#19191b}.black{fill:#0e0e10}.paper{fill:#f6f3e9}.silver{fill:#bdbcb5}.steel{fill:#777775}.shade{fill:#414143}.hot{fill:#ff3987}
+      .key{stroke:#f6f3e9;stroke-width:3.4}.white{stroke:#f6f3e9;stroke-width:1.4}.cut{stroke:#19191b;stroke-width:1.6}.thin{stroke-width:.85}
+    </style>
+    <pattern id="etch" patternUnits="userSpaceOnUse" width="4.3" height="5" patternTransform="rotate(32)"><path d="M1 0V5" stroke="#19191b" stroke-width="1.45" stroke-linecap="butt"/></pattern>
+    <pattern id="cross" patternUnits="userSpaceOnUse" width="5" height="7" patternTransform="skewX(-22)"><path d="M0 0L5 7M0 7L5 0" stroke="#19191b" stroke-width="1.1"/></pattern>
+    <pattern id="light" patternUnits="userSpaceOnUse" width="4" height="5" patternTransform="rotate(41)"><path d="M1 0V5" stroke="#f6f3e9" stroke-width="1.15" stroke-linecap="butt"/></pattern>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="5.4" height="3.3" patternTransform="skewY(-5) skewX(-13)"><path d="M0 1.65 2.7 0 5.4 1.65 2.7 3.3Z" stroke="#bdbcb5" stroke-width=".48"/></pattern>
+
+    <!-- Each polished spoke has a rolled outer edge, a black bevel and a lug in the next web. -->
+    <g id="spoke">
+      <path class="paper cut" d="M-4.5-4.5-6.9-29Q-7-35 0-36 7-35 6.9-29L4.5-5Q0-2-4.5-4.5Z"/>
+      <path class="ink" d="M2.2-6.8-.5-26-4.4-30Q-1-34 4.3-31L4-26Z"/>
+      <path class="steel" d="M-2.3-10-5-30-.7-22Z"/>
+      <circle cx="6.6" cy="-9.1" r="2.3" class="ink"/><path class="white thin" d="m5.4-9 .5-1.2 1.5-.2"/>
     </g>
-    <g id="lamp"><circle r="31"/><circle r="25" fill="#19191b" stroke-width="2"/><circle r="21" fill="url(#hatch)" stroke="#f6f3e9" stroke-width="2"/><path d="M-17 6Q-19-18 6-18L-7-1 14-10Q8 3-17 6Z" stroke="none"/><path d="M-7 14Q5 20 15 7" fill="none" stroke="#f6f3e9" stroke-width="2"/></g>
-    <g id="flare" stroke="none"><path d="M0-27 4-5 21 0 4 4 0 27-4 5-21 0-4-4Z"/></g>
+    <g id="center">
+      <circle r="34" class="white"/><circle r="16.5" class="silver cut"/><circle r="14.3" class="paper cut thin"/>
+      <use xlink:href="#spoke"/><use xlink:href="#spoke" transform="rotate(72)"/><use xlink:href="#spoke" transform="rotate(144)"/><use xlink:href="#spoke" transform="rotate(216)"/><use xlink:href="#spoke" transform="rotate(288)"/>
+      <circle r="6.2" class="ink"/><circle r="4.6" class="paper"/><path class="ink" d="M-4-1Q0 2 4-1 3 4 0 4T-4-1Z"/><path class="white thin" d="M-3 2.3Q0 5 3 2.3"/>
+    </g>
+    <g id="rim">
+      <circle r="42.2" class="paper cut"/><circle r="39.3" class="ink"/><circle r="36.6" class="white thin"/>
+      <path class="silver" d="M-38-1A38 38 0 0 1 30-23Q-23-55-34-4L-35 2Z"/>
+      <path class="paper" d="M-39 2A39 39 0 0 0 36 15Q26 30 15 32L23 28Q-16 48-34 4Z"/>
+      <path class="white thin" d="M-38-7Q-35-26-17-34M-32 21Q-24 33-10 36M20-33Q33-25 37-10"/>
+    </g>
+    <g id="rubber">
+      <ellipse rx="48" ry="56.5" class="black"/>
+      <ellipse rx="44.4" ry="52.4" stroke="#777775" stroke-width="1.2"/>
+      <path class="white" d="M-45 11Q-42 37-22 48M-39-25Q-34-36-25-42M-13 51Q12 58 30 39"/>
+      <path d="M-42 12Q-39 34-20 45M4 50Q33 47 41 15M-42-12Q-39-30-24-41" stroke="#bdbcb5" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="1.2 3.5"/>
+      <ellipse rx="38.5" ry="44.8" stroke="#777775" stroke-width="1"/>
+    </g>
+    <clipPath id="rear-lip"><circle r="34.7"/></clipPath>
+    <g id="sealed-beam">
+      <ellipse rx="12.7" ry="22.8" class="ink white"/>
+      <ellipse rx="10.5" ry="20.6" class="paper"/>
+      <ellipse cx="-.6" rx="9.1" ry="18.9" class="ink"/>
+      <path class="silver" d="M-8.8 1Q-8-18 1-18L-3-5 6-12 7-3Q3 2-8.8 1ZM-8 4Q1 6 7.6.5 5 17-2 18Z"/>
+      <path class="white" d="M-7-6Q-4-17 .3-17M-6-2 3-12M-2 8 4 5M-2 15Q3 13 5 7"/>
+      <path class="cut thin" d="M-5-11V9M-2-14V14M1-8V9M4-9V4M-8 0Q0 2 8-3"/>
+      <path class="paper" d="M-7-4 4-9 2-4-7-1ZM-3 7 5 4 1 8Z"/>
+    </g>
+    <g id="fog">
+      <rect x="-7.5" y="-7.1" width="15" height="14.2" rx="3.5" class="ink white"/>
+      <path fill="#ffda61" d="M-5.7-1V-4Q-5.7-5.5-4-5.5H5.7V-1ZM-5.7 1H5.7V3Q5.7 5.5 3 5.5H-5.7Z"/>
+      <path class="white thin" d="M-4-3.8H2M-4 2.5H-.5"/>
+    </g>
   </defs>
-  <circle cx="526" cy="271" r="243" fill="url(#dots)" stroke="none"/>
-  <path d="M40 240H208M80 224H241M757 115H906M798 129H873M39 483H278M194 498H488M713 448H849M757 434H913" fill="none" stroke="#ff3987" stroke-width="4"/>
-  <use xlink:href="#flare" transform="translate(104 169)"/><use xlink:href="#flare" transform="translate(864 178) scale(.65)"/><use xlink:href="#flare" transform="translate(718 68) scale(.54)"/>
-  <path d="M33 461 878 361 931 375 897 392 924 394 651 502 742 497 612 521 416 533 443 520 248 518 336 500 93 483 162 476Z" stroke="none" fill="#0b0b0d"/>
-  <path d="M78 357Q65 483 140 484L198 481Q231 474 238 428L533 473 575 517 620 517 678 424 818 369Q820 415 864 407L891 388 908 293 613 252Z" fill="#19191b" stroke="#f6f3e9"/>
-  <use xlink:href="#wheel" transform="translate(858 338) skewY(-12) scale(.47 .74)"/>
-  <use xlink:href="#wheel" transform="translate(616 417) skewY(-11) scale(.752 1.07)"/>
-  <!-- Roof, glazing and quarter window -->
-  <path d="M379 274Q511 156 556 146 640 127 749 147L849 223 673 284Z" stroke-width="10" stroke="#f6f3e9"/>
-  <path d="M387 269Q512 160 560 149 658 130 750 151L848 226 648 287Z"/>
-  <path d="M423 259Q530 168 561 162 620 151 710 160L641 270Z" fill="#19191b"/>
-  <path d="M532 247 615 162 673 163 581 256ZM598 256 684 164 693 165 620 258Z" stroke="none" fill="url(#grille)"/>
-  <path d="M471 251 546 186 612 163 582 187 528 219 575 209 528 242Z" stroke="none"/>
-  <path d="M657 270 728 161Q744 155 758 170L824 222Z" fill="#19191b"/>
-  <path d="M757 167 755 242M726 174 676 253 730 235M763 180 799 218" fill="none" stroke="#f6f3e9" stroke-width="3"/>
-  <path d="M725 182 692 237 708 234Z M765 192 787 218 765 224Z" stroke="none"/>
-  <!-- Stamped underside of the open hood -->
-  <path d="M343 256 147 52Q142 40 163 42L486 86Q504 90 518 107L653 271Z" fill="#19191b" stroke="#f6f3e9" stroke-width="8"/>
-  <path d="M351 241 175 60 489 101 620 256Z" fill="none" stroke="#f6f3e9" stroke-width="3"/>
-  <path d="M217 82 313 182 321 98ZM348 102 364 193 452 171ZM399 109 529 193 475 119ZM384 210 489 189 566 235Z" stroke="#f6f3e9" stroke-width="7" fill="none"/>
-  <path d="M185 73 322 224 290 206ZM503 105 650 265 631 257Z" fill="#ff3987" stroke="none"/>
-  <path d="M159 50 392 81M199 55 260 63" stroke="#ff3987" stroke-width="3"/>
-  <path d="M542 213 597 285 574 281 551 248 547 269 534 264Z"/>
-  <circle cx="547" cy="227" r="5"/>
-  <!-- Air cleaner, distributor, belts and intake runners -->
-  <path d="M54 310 285 251 608 260 637 288 475 365Z"/>
-  <path d="M111 308 309 260 610 270 454 347Z" fill="#19191b"/>
-  <path d="M194 303 193 279 232 260 286 260 288 298Z M381 301 435 257 491 264 522 298Z" fill="url(#hatch)" stroke="#f6f3e9"/>
-  <path d="M257 304V270L292 244 397 248 436 283V318Z"/>
-  <path d="M220 303Q236 251 308 285L336 319M375 315Q365 254 463 283L493 310M398 321Q409 282 450 300L461 316" fill="none" stroke="#ff3987" stroke-width="7"/>
-  <path d="M264 216 267 249Q269 269 352 271T443 252L449 220Z"/>
-  <path d="M274 231V250Q342 276 439 252V231Z" fill="url(#hatch)"/>
-  <ellipse cx="356" cy="217" rx="93" ry="21"/><ellipse cx="356" cy="215" rx="72" ry="13" fill="#19191b"/>
-  <path d="M293 215Q323 201 407 214L360 214 320 221Z" stroke="none"/><path d="M356 213V202M349 206H363" stroke="#ff3987"/>
-  <circle cx="311" cy="309" r="29"/><circle cx="311" cy="309" r="17" fill="#19191b"/><circle cx="311" cy="309" r="5"/>
-  <path d="M120 315 155 295 469 319 448 352Z"/><path d="M144 313 168 305 437 327 422 335Z" fill="#19191b"/>
-  <!-- Fender, rocker, long side stripe and bumper return -->
-  <path d="M464 332Q522 289 617 267L774 233 820 215 917 211 903 237 914 255 904 334 902 336Q909 251 858 258 808 265 805 370L695 422Q706 302 633 300 544 300 526 458L474 477Z" stroke="#f6f3e9" stroke-width="8"/>
-  <path d="M462 334Q524 292 618 268L784 231 823 214 917 211 902 237 913 255 904 323Q903 246 858 254 803 260 801 369L698 417Q704 295 631 296 544 299 522 458L474 475Z"/>
-  <path d="M497 338 902 233 912 255 902 287Q875 222 824 276L798 302 693 341Q670 282 618 296 570 302 534 374L490 390Z" fill="#19191b"/>
-  <path d="M489 339 903 233 907 241 491 349Z" fill="#ff3987" stroke="none"/>
-  <path d="M493 354 899 247" fill="none" stroke="#ff3987" stroke-width="2"/>
-  <path d="M697 352 801 312 793 364 702 406Z M488 402 532 380 518 439 487 456Z" fill="url(#hatch)" stroke="none"/>
-  <path d="M686 260 698 311 705 383 772 354 789 267 788 233M837 222 900 219M707 399 795 360M533 314Q575 289 643 280" fill="none" stroke-width="2"/>
-  <path d="M735 274 759 268" stroke="#f6f3e9" stroke-width="4"/>
-  <path d="M660 273 665 251Q640 246 650 230L675 228Q688 245 674 249L679 268Z"/><path d="M652 238 670 235" stroke-width="3"/>
-  <path d="M524 389 507 396 507 406 522 398Z M897 268 908 266 907 276 900 279Z" fill="#ff3987" stroke-width="2"/>
-  <!-- Twin round lamps, grille, chrome and lower valance -->
-  <path d="M48 304 493 339 490 414 502 433 484 480 73 441 54 400Z" stroke-width="9" stroke="#f6f3e9"/>
-  <path d="M47 304 495 339 489 420 56 387Z"/><g transform="matrix(1 .08 0 1 58 312)">
-    <path d="M0 0H426L421 73H6Z" fill="#19191b"/>
-    <path d="M133 9H290V64H133Z" fill="url(#grille)" stroke="#f6f3e9" stroke-width="2"/>
-    <path d="M198 30H225L213 44Z" fill="#ff3987" stroke="none"/>
-    <use xlink:href="#lamp" x="36" y="36"/><use xlink:href="#lamp" x="98" y="36"/><use xlink:href="#lamp" x="325" y="36"/><use xlink:href="#lamp" x="388" y="36"/>
+
+  <!-- Sidewalls and barrel depth sit behind the cutouts in the quarter and front fender. -->
+  <path class="black key" d="M150 489 165 539Q176 589 210 590L231 591Q262 590 274 556L556 576 565 594 582 595Q594 622 620 625L645 625Q677 624 694 586L699 507 233 453Z"/>
+  <path class="shade" d="M238 582Q256 564 253 522L274 531 271 557 255 577ZM645 620Q671 599 675 563L693 578 678 603Z"/>
+  <path fill="url(#etch)" d="M231 587Q259 562 250 523L275 532 270 562 251 584ZM642 622Q669 602 674 566L694 582 682 605 662 618Z"/>
+  <path stroke="#bdbcb5" stroke-width="1.2" d="M234 586Q254 574 259 552M244 585Q257 575 262 560M649 621Q665 612 674 594M660 618Q674 607 679 593"/>
+  <g transform="translate(210 529) matrix(.89 0 .075 1.055 0 0)">
+    <use xlink:href="#rubber"/>
+    <g transform="scale(.76 .9)">
+      <use xlink:href="#rim"/>
+      <g clip-path="url(#rear-lip)">
+        <circle r="35" class="silver"/>
+        <path class="ink" d="M-33-25-24-21-28 0-33 6-19 11-6 31 26 33 47-33Z"/>
+        <path class="paper" d="M-30-7Q-24-37 7-35-16-29-18-9L-23-1-22-16ZM-28 5Q-20 33 12 34L-8 25-14 8-21 6-13 25Z"/>
+        <ellipse cx="17" rx="28" ry="34" class="black white"/>
+        <ellipse cx="20" rx="27" ry="32" class="white thin"/>
+        <use xlink:href="#center" transform="translate(20 -2) scale(.81 .94) rotate(54)"/>
+      </g>
+    </g>
   </g>
-  <path d="M55 395 498 426 483 479 76 439Z"/>
-  <path d="M69 408 477 446 473 463 87 430Z" fill="#19191b"/>
-  <path d="M97 420 144 424M391 447 449 452" stroke="#ff3987" stroke-width="7"/>
-  <path d="M41 381 490 417 523 405 520 430 489 444 44 404Z"/>
-  <path d="M48 392 486 429 516 416 490 439 97 402Z" fill="#19191b" stroke="none"/>
-  <path d="M214 406 326 415 322 456 212 446Z" fill="#19191b"/><path d="M219 412 319 420 317 450 218 442Z" fill="none" stroke="#f6f3e9" stroke-width="2"/>
-  <path d="M248 438 260 417H266L254 438ZM259 439 271 418H280L268 440ZM273 440 285 419H298L286 441Z" fill="#ff3987" stroke="none"/>
-  <use xlink:href="#flare" transform="translate(484 418) scale(1.4)"/><use xlink:href="#flare" transform="translate(87 315) scale(.65)"/>
+  <g transform="translate(625 569) skewX(5)">
+    <use xlink:href="#rubber"/>
+    <g transform="scale(.88 1.03)">
+      <use xlink:href="#rim"/>
+      <path class="steel" d="M-34 0Q-33-33 6-34-23-32-28 0T9 34Q-32 34-34 0Z"/>
+      <use xlink:href="#center" transform="translate(2.2 -.4) scale(.965 1) rotate(-18)"/>
+    </g>
+  </g>
+
+  <!-- Spoiler, swept under the valance. -->
+  <path class="steel key" d="M703 588 846 571 862 587Q812 609 758 613L714 605Q709 604 703 588Z"/>
+  <path class="ink" d="M705 593 850 575 843 580Q804 597 742 600L758 611 713 604Z"/>
+  <path fill="url(#light)" d="M712 595 738 599 755 610 714 603Z"/>
+  <path class="paper" d="M748 601Q805 598 850 579L857 586 842 591 845 587Q811 602 758 610Z"/>
+  <path class="cut thin" d="M745 601 759 612Q822 602 861 586L850 576"/>
+
+  <!-- Single outer contour. The roof, cowl and hood share the same continuous black paint. -->
+  <path class="ink key" d="M100 483Q102 451 109 435 111 429 119 428L168 423C291 381 304 373 431 373 499 373 534 371 558 386Q582 405 603 428C694 438 837 464 888 496Q892 499 889 502L878 506 874 537 885 544 852 573Q828 596 697 595C685 544 656 512 603 513 557 513 545 540 563 595L280 579Q272 570 263 539C255 498 235 479 199 479 169 479 156 499 164 539L136 529Q120 523 109 505Z"/>
+  <!-- Roof crown and rear deck return -->
+  <path class="steel" d="M172 424C299 381 312 375 440 375Q530 372 555 387L439 392 421 397Q378 390 312 397L283 406 234 417 259 406Z"/>
+  <path class="paper" d="M202 416Q299 378 362 378L469 375Q521 374 548 383L502 380 512 383Q470 378 393 383L414 380Q345 379 286 394Z"/>
+  <path fill="url(#etch)" d="M235 415Q312 385 382 383L466 380 404 394 313 396ZM436 391 485 381 541 384 552 386Z"/>
+  <path class="white thin" d="M120 431 170 425Q282 386 344 380M182 426Q224 422 271 432M272 407 299 399M458 388 543 385"/>
+  <path class="paper" d="M115 431 167 425 145 432 121 435ZM188 426Q256 424 293 441L243 431Z"/>
+  <!-- Side glass, quarter divider and a low interior silhouette -->
+  <path class="black white" d="M288 440Q301 415 314 400 319 394 367 394 416 394 424 399 433 405 460 449L457 456 319 447Z"/>
+  <path class="shade" d="M293 430 316 401Q321 396 368 396 412 396 422 401L449 435 409 433 388 439 338 430Z"/>
+  <path class="silver" d="M295 428 316 401Q327 396 378 397L336 412 355 410 313 430ZM402 399Q419 399 423 404L442 430 420 414 428 426Z"/>
+  <path fill="url(#etch)" d="M295 428 316 401 358 397 341 412 323 430Z"/>
+  <path class="paper" d="M312 410 320 399Q346 395 399 398L348 402 328 416 340 404ZM332 426 362 403 367 403ZM408 402 421 404 434 422Z"/>
+  <path class="ink" d="M321 396 325 396 316 431 328 430 372 433 390 437 424 438 403 433 410 432 451 435 457 449 350 443 291 439 294 427 312 430Z"/>
+  <path class="white thin" d="M322 398 314 430 354 432 386 437 422 439M406 433 451 435M295 429 313 430M326 445 447 452"/>
+  <path class="cut" d="M302 448 286 444 288 437M422 396Q435 404 468 455"/>
+  <!-- Windshield. The scoop hides its lower right corner. -->
+  <path class="black white" d="M440 393Q492 388 557 388L602 429 547 446Q512 455 478 455L438 397Z"/>
+  <path class="shade" d="M442 395 554 390 596 428 519 450 481 452Z"/>
+  <path class="silver" d="M443 395 545 391 483 402 510 401 470 419 489 417 480 448Z"/>
+  <path fill="url(#etch)" d="M446 397 515 394 485 433 478 445Z"/>
+  <path class="paper" d="M444 395 518 392 470 399 479 400 453 405 466 427ZM557 393 592 426 575 418 583 427 551 401 519 400ZM479 450 512 445 502 450Z"/>
+  <path fill="url(#light)" d="M557 391 581 413 531 403 506 406 542 392ZM498 449 527 409 513 442 538 431 531 442Z"/>
+  <path class="white thin" d="M435 398 473 455M451 397 479 441M462 401 485 398M556 394 589 425M496 452 538 446"/>
+
+  <!-- Closed hood: long rolled shoulders, raised cowl scoop and leading lip -->
+  <path class="black" d="M476 456Q515 454 545 447L540 435Q572 429 603 428C701 438 848 471 889 499 865 510 801 516 746 514L711 493Z"/>
+  <path class="steel" d="M541 435 603 428Q765 449 830 480L869 502 824 486Q747 457 630 451L613 456 590 443Z"/>
+  <path class="paper" d="M541 435 604 428Q739 445 819 475L785 467 799 474Q736 450 625 438L649 443 591 435Z"/>
+  <path fill="url(#etch)" d="M551 435 598 432 682 443 761 460 801 475 714 457 628 448Z"/>
+  <path class="black" d="M543 437Q631 442 742 463L790 478 759 473 779 482 607 455 545 448Z"/>
+  <path class="white" d="M543 447 540 435Q577 429 603 428M546 437Q656 441 752 466M546 449 607 455 617 450M777 472Q823 483 866 505M798 466Q858 481 882 497"/>
+  <path class="shade" d="M481 457 545 449 605 458 655 455Q753 463 813 497L784 490 810 502 729 495 672 482Z"/>
+  <path class="paper" d="M503 458 539 452 580 456 548 455 535 458 624 469ZM612 460Q722 474 763 490L699 477 735 488 681 475ZM814 475Q860 485 883 499L870 500 856 492 861 497Z"/>
+  <path fill="url(#light)" d="M544 458 652 468 732 489 763 504 728 497 696 485 576 466ZM763 476 817 487 849 506 830 507Z"/>
+  <path class="white thin" d="M553 447 603 452M486 460Q630 472 706 490M607 458Q738 468 780 490M631 453 734 468M751 506Q816 514 884 500M771 505 799 507M803 472 837 488"/>
+
+  <!-- Two-tone sheet metal. Long tapered cuts carry the reflections across the door. -->
+  <path class="silver" d="M100 482Q103 447 113 431L120 437C198 428 259 434 303 451L481 464Q604 474 707 493 729 497 745 514L776 514 762 562 852 571Q820 596 697 595C685 544 656 512 603 513 557 513 545 540 563 595L280 579Q272 570 263 539C255 498 235 479 199 479 169 479 156 499 164 539L136 529Q120 523 109 505Z"/>
+  <path class="paper" d="M105 469 114 435 123 440Q222 429 298 453L485 467Q672 483 716 497L736 511 674 505 686 509 487 491 439 486 448 489 289 478 225 469 244 475 193 468 142 470 181 464Z"/>
+  <path class="silver" d="M120 445Q220 431 291 453L268 451 301 459 267 456 286 461Q216 439 120 445ZM333 457 480 468 472 482 453 478 465 482 316 475 350 463 330 466ZM509 472 633 485 686 498 594 486 634 494 502 481Z"/>
+  <path fill="url(#etch)" d="M104 469 114 436 120 439 179 437 128 451 184 443 154 457 175 455 144 465ZM228 440 300 453 334 456 288 460 310 466 223 449 247 450ZM396 463 477 467 469 482 429 479 447 475 373 472ZM605 483 711 496 731 508 698 505 682 498Z"/>
+  <path class="steel" d="M103 475 166 471 139 482 169 478 154 494 158 511 111 504ZM229 477Q240 478 272 497L265 490 301 501 289 494 355 502 331 502 381 514 467 519 439 512 530 520 567 515Q552 530 553 564L263 542Q254 499 229 477ZM647 515 713 521 732 516 718 557 753 563 756 580 817 581 774 590 697 593Q685 541 647 515Z"/>
+  <path fill="url(#etch)" d="M103 480 161 476 138 488 150 485 155 517 111 504ZM238 481 284 508 277 499 356 519 346 513 489 530 454 522 550 527 552 564 266 543Q257 501 238 481ZM656 519 708 527 696 531 714 543 696 539 711 564 757 575 753 590 699 593Q681 539 656 519Z"/>
+  <path class="shade" d="M111 507 160 519 163 537 136 528ZM265 540 555 558 561 593 280 578ZM702 578 791 588 749 594 698 593Z"/>
+  <path class="silver" d="M115 508 157 518 159 528 132 520ZM268 544 554 561 557 582 278 566Z"/>
+  <path fill="url(#cross)" d="M115 509 159 518 162 536 134 526ZM268 544 365 551 322 554 341 557 285 557 325 566 277 564ZM489 558 554 560 559 584 486 577 509 574 479 573 547 567Z"/>
+  <path class="paper" d="M270 545 492 559 536 562 407 556ZM280 569 558 584 558 588 306 573ZM689 514 753 515 760 521 749 520 717 521ZM681 533 700 539 715 558 692 551Z"/>
+  <path class="cut" d="M110 505 160 518M264 541 555 559M278 568 559 584M302 451Q293 464 293 481L291 484 292 487Q289 548 306 570L476 580Q481 581 482 573L486 497 484 492 485 487Q485 469 478 464"/>
+  <path class="cut thin" d="M253 476 293 481 484 492 606 504M496 495 569 502M309 568 478 577M323 575 543 587M137 470Q165 465 194 467M255 490 265 502M680 510 731 513"/>
+  <path class="white" d="M294 489Q292 540 307 567M488 502 485 565M301 483 477 494M507 497 554 502M265 539 550 557M279 563 399 571"/>
+  <!-- Flared lips and the two stacked openings ahead of the front tire -->
+  <path class="ink" d="M164 540C151 493 170 475 200 475 242 475 259 503 266 541L273 566 262 538C252 497 234 480 199 480 169 480 159 500 165 540ZM562 593C539 528 562 508 603 508 656 508 687 541 700 594L696 596C681 544 655 514 603 514 559 514 546 540 563 593Z"/>
+  <path class="white" stroke-width="2" d="M158 521Q153 467 209 474 242 476 257 510M260 520 267 540M554 556Q546 500 619 507 671 514 690 560M693 568 701 592"/>
+  <path class="white thin" d="M163 531Q160 520 164 501M178 484Q214 466 242 495M557 559Q558 516 594 513M617 513Q671 518 691 576"/>
+  <path class="black cut" d="M730 526 752 527 748 536 726 535ZM725 539 746 540 742 549 721 548Z"/>
+  <path class="shade" d="M746 528H751L747 535H742ZM741 541H745L741 548H737Z"/>
+  <path class="white" d="M725 535 747 537M720 548 742 550"/>
+  <path class="paper cut" d="M97 481 108 484 112 506Q101 505 97 481Z"/><path class="ink" d="M100 486 107 488 109 503 105 498 106 491Z"/>
+  <!-- The hairline follows the rear kick-up, then rolls over the nose. -->
+  <path stroke="#19191b" stroke-width="5.5" d="M114 432Q116 438 123 437C198 428 259 434 303 451L481 464Q604 474 707 493 729 497 745 514 824 517 887 501"/>
+  <path stroke="#ff3987" stroke-width="3.1" d="M114 432Q116 438 123 437C198 428 259 434 303 451L481 464Q604 474 707 493 729 497 745 514 824 517 887 501"/>
+  <path stroke="#ff3987" stroke-width=".85" d="M139 431Q234 421 304 446L483 459M555 466Q622 473 706 488"/>
+
+  <!-- Recessed grille, lamps, bumper return and air slot -->
+  <path class="black" d="M771 517Q831 516 878 505L874 538 845 556 761 564Z"/>
+  <path fill="url(#mesh)" d="M782 521Q839 518 871 510L865 539Q846 553 775 557Z"/>
+  <path class="white thin" d="M781 518Q835 517 872 508M787 521Q823 521 854 514M778 557Q833 556 863 542"/>
+  <use xlink:href="#sealed-beam" transform="translate(769 538) skewX(-12) scale(.96 .95)"/>
+  <use xlink:href="#sealed-beam" transform="translate(872 522) skewX(-10) scale(.42 .62)"/>
+  <use xlink:href="#fog" transform="translate(802 535.5) skewX(-17) rotate(-3) scale(.97 .93)"/>
+  <use xlink:href="#fog" transform="translate(864 523.5) skewX(-20) rotate(-12) scale(.52 .76)"/>
+  <path class="black" d="M751 569 873 553 851 575Q819 581 765 582 757 581 751 569Z"/>
+  <path class="cut thin" d="M708 593Q802 596 852 575M706 576 743 578"/>
+  <path class="paper cut" d="M701 560Q829 566 875 537L887 544Q890 546 885 550C858 571 780 578 699 569Q692 566 701 560Z"/>
+  <path class="ink" d="M698 565Q755 573 836 563L857 557 850 554 877 540 885 545Q848 573 752 572L700 568Z"/>
+  <path class="silver" d="M702 564 785 566 733 568ZM787 570Q845 565 863 554L858 552 878 541 882 545 865 556 868 553 846 563Z"/>
+  <path class="white thin" d="M714 568Q792 576 853 562M863 559 886 546M767 579 818 576"/>
 </svg>
